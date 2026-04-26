@@ -1,0 +1,16 @@
+.vscode/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+trash/
+The Guardian/
+documents/
+test_stats/
+Таблицы для отчёта/
+NYT_stats/
+
+*.docx
+*.pdf
+*.pptx
+*.csv
